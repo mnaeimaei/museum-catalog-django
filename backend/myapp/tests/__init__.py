@@ -1,0 +1,28 @@
+#[ProjectName]/backend/myapp/tests/__init__.py
+
+
+from .viewset_RDF1_GrammarMenu import GrammarTypeViewSet
+from .viewset_RDF1_VocabType import VocabTypeViewSet
+from .viewset_RDF04_Noun import NounViewSet
+from .viewset_RDF05_Adjective import AdjectiveViewSet
+from .viewset_RDF06_Adverb import AdverbViewSet
+from .viewset_RDF07_Clock import ClockViewSet
+from .viewset_RDF08_Number import NumberViewSet
+from .viewset_RDF09_Conjunction import ConjunctionViewSet
+from .viewset_RDF10_Preposition import PrepositionViewSet
+from .viewset_RDF11_Quantifier import QuantifierViewSet
+from .viewset_RDF12_Subjunction import SubjunctionViewSet
+from .viewset_RDF13_Pronoun import PronounViewSet
+from .viewset_RDF14_Determiners import DeterminerViewSet
+from .viewset_RDF15_VerbPhrasal import VerbPhrasalViewSet
+from .viewset_RDF16_VerbForms import VerbFormsViewSet
+from .viewset_RDF17_VerbInTenses import VerbInTensesViewSet
+from .viewset_RDF18_Interrogative import InterrogativeViewSet
+from .viewset_RDF19_Pronounciation import PronunciationViewSet  
+from .viewset_RDF20_TenseType import TenseTypeViewSet
+from .viewset_RDF21_TranslationType import TranslationTypeViewSet
+from .viewset_RDF22_GrammarTranslation import GrammarTranslationViewSet
+from .viewset_RDF23_GrammarTranslationExample import GrammarTranslationExampleViewSet
+from .viewset_RDF_mixins_progress import ProgressMixin
+from .viewset_RDF_mixins_seen import SeenMixin
+
